@@ -1,0 +1,47 @@
+# Tarkov FPS Fix
+
+> Tarkov FPS Fix is a free, open-source FPS booster and stutter fix for Escape from Tarkov on Windows 10 and 11 that sets the best Tarkov graphics settings for your PC, tunes PostFX, RAM and CPU options and measures the result with a built-in benchmark.
+
+Tarkov FPS Fix reads your GPU, CPU, memory and display, estimates fps on nine maps before and after its changes, and writes only after you click Apply all. It makes 14 explained changes: 9 graphics values in `Graphics.ini` (Object LOD, overall visibility, shadows, DLSS or FSR, NVIDIA Reflex, HBAO, SSR, Z-blur / chromatic aberrations / noise), 3 values in `Game.ini` (game FPS limit, lobby FPS limit, Automatic RAM cleaner) and 2 Windows options (power plan, Game Mode). A backup is saved before anything is written.
+
+It is for Escape from Tarkov players on Windows who lose frames on Streets of Tarkov and other large maps, or who stutter with 16 GB of RAM. The two options players argue about most get a clear answer: Automatic RAM cleaner on with 16 GB and off with 32 GB; Only use physical cores depends on the CPU, so the app benchmarks both.
+
+It changes only the game's own settings files in `%AppData%\Battlestate Games\Escape from Tarkov\Settings\`, and only while the game and the launcher are closed, plus the Windows power plan and Game Mode. It does not inject code, read or write game memory, hook DirectX, draw an overlay, use screen filters or change the game process, its priority or affinity. Escape from Tarkov uses BattlEye; everything the app does can be done by hand in the in-game settings and Windows Settings, but no third-party tool can promise anything on behalf of Battlestate Games, and this project does not.
+
+## Key facts
+
+- Price: free, no ads, no paid tier, no account, no telemetry
+- License: MIT (open source)
+- Platforms: Windows 10 (21H2+) / 11, 64-bit; Escape from Tarkov from the BSG launcher or Steam; PvE mode uses the same files
+- Network: the only request is the update check against GitHub Releases, which can be turned off
+- What it changes: `Graphics.ini`, `Game.ini`, `PostFx.ini`, Windows power plan, Game Mode
+- What it never touches: the game process and memory, files in the install folder, BattlEye, process priority and affinity
+- Benchmark: PresentMon, 90 s, average fps, 1% and 0.1% lows, stutters per minute, CSV export
+- Undo: an Original settings snapshot, a backup before every change, one-click restore; backups are plain file copies in `%LOCALAPPDATA%\Tarkov FPS Fix\backups`
+- Version: 1.0.0
+- Not affiliated with or endorsed by Battlestate Games. Escape from Tarkov is a trademark of Battlestate Games Limited.
+
+## Features
+
+- Per-map fps estimates for Streets of Tarkov, Lighthouse, Shoreline, Woods, Interchange, Customs, Reserve, Ground Zero and Factory
+- One-click Apply all with 14 explained changes and a backup first
+- Graphics presets: Recommended, Streets only, Low-end; any line can be switched off
+- DLSS on RTX cards, FSR on AMD and GTX cards, NVIDIA Reflex On + Boost
+- PostFX presets (Off, Night clarity, Day neutral) for the game's own sliders, with a preview
+- RAM and CPU advice, mip streaming, temp cache cleanup, read-only checks (SSD, XMP/EXPO, page file, GPU driver age, apps using RAM)
+- Backups, detection of files reset by game updates, one-click restore
+
+## Common questions
+
+- What are the best settings for Escape from Tarkov? — For most PCs: Object LOD 2–2.5, overall visibility 1000–2000 by map, shadows Low or Medium, DLSS or FSR Quality, Reflex On + Boost, HBAO and SSR off, game FPS limit at refresh rate minus 3.
+- How do I get more FPS on Streets of Tarkov? — Lower Object LOD and overall visibility, then shadows, and use DLSS or FSR. With 16 GB of RAM turn on the Automatic RAM cleaner.
+- Should I use "Only use physical cores"? — It depends on the CPU; benchmark with it on and off on the same map and keep the better one.
+- Can I get banned for using Tarkov FPS Fix? — No tool can promise anything on behalf of Battlestate Games. The app only edits the game's own settings files while the game is closed and never touches the game process, memory or BattlEye.
+- Where are the Tarkov settings files? — `%AppData%\Battlestate Games\Escape from Tarkov\Settings\`.
+- How do I undo the changes? — Open Backups, pick Original settings and click Restore.
+
+## Links
+
+- [README](https://github.com/BadgeFlamingo/tarkov-fps-fix#readme): full description, per-map estimates, settings table, BattlEye section, FAQ
+- [Download](https://github.com/BadgeFlamingo/tarkov-fps-fix/releases/latest): latest installer and portable zip with SHA-256 checksums
+- [Changelog](https://github.com/BadgeFlamingo/tarkov-fps-fix/blob/main/CHANGELOG.md)
