@@ -1,0 +1,49 @@
+name: Bug report
+description: Something is not working in Tarkov FPS Fix
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/BadgeFlamingo/tarkov-fps-fix/issues) first.
+        Tip: *Settings → Copy diagnostics* fills most fields below. It contains no account or profile names.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Clicked Apply all with the game closed  2. Started a raid on Streets  3. Graphics settings were back to the old values"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Optimize / Apply all, Graphics, PostFX, System (RAM, CPU, Windows), Benchmark, Backups / restore, Settings / game folder detection, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tarkov FPS Fix version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game version and launcher
+      description: Shown in the bottom corner of the game's main menu.
+      placeholder: "1.0.x, Steam / BSG launcher"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics / log
+      render: shell
