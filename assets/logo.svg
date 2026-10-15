@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="t">
+  <title id="t">Tarkov FPS Fix logo</title>
+  <rect width="256" height="256" rx="40" fill="#121311"/>
+  <rect x="70" y="70" width="116" height="116" fill="none" stroke="#ff7d33" stroke-width="16"/>
+  <path d="M128 38v64M128 154v64M38 128h64M154 128h64" stroke="#ff7d33" stroke-width="16"/>
+</svg>
