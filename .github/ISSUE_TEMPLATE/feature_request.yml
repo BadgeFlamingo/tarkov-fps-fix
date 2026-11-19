@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a feature or improvement for Tarkov FPS Fix
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "My laptop has an iGPU and a dGPU. I would like the app to show which one the game uses…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work? If it depends on game data, say where the data comes from.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea only changes the game's own settings files or Windows options, and can be undone
+          required: true
+        - label: The idea does not read or change the game process or memory
+          required: true
