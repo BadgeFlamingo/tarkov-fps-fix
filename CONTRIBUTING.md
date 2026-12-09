@@ -32,7 +32,6 @@ npm run tauri dev
 - **New or changed setting**: say which file and key it writes, the old and new value, why it helps and a source (patch notes, a benchmark you ran with the CSV attached).
 - **Every change is reversible**: it goes through the backup system and is listed in the Backups diff.
 - **Estimates**: changes to the per-map fps model need before/after benchmark CSVs from at least two PCs.
-- **UI** changes follow `design/DESIGN.md`: Barlow and Barlow Condensed, one flat orange accent `#ff7d33`, 4 px radii, 1 px hairlines, no gradients, no emoji in the UI. Re-render the screenshots with `python design/render.py .`
 - No new network requests without discussion. The only automatic request is the update check.
 - Update `CHANGELOG.md` under **Unreleased**.
 
