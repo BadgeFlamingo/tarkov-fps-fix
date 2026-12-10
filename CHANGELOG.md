@@ -14,6 +14,15 @@ A maintenance release.
 - Per-map presets cover the current patch build
 - Backup restore keeps custom launch options
 
+## 1.2.3 — 10 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Per-map presets cover the current patch build
+- Backup restore keeps custom launch options
+
 ## [1.2.2] - 2026-12-09
 
 ### Added
