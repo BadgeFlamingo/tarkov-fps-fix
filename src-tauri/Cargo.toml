@@ -1,6 +1,6 @@
 [package]
 name = "tarkov_fps_fix"
-version = "1.2.2"
+version = "1.2.3"
 description = "Tarkov FPS Fix"
 authors = ["BadgeFlamingo"]
 license = "MIT"
