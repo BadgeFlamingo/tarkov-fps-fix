@@ -161,8 +161,8 @@ Before the first change the app saves your **original settings**, and before eve
 
 | Package | File | Notes |
 |---|---|---|
-| Installer | [`TarkovFPSFix-Setup-1.0.0-x64.exe`](https://github.com/BadgeFlamingo/tarkov-fps-fix/releases/latest/download/tarkov-fps-fix.zip) | Start menu entry, update check against GitHub Releases |
-| Portable | [`TarkovFPSFix-1.0.0-portable-x64.zip`](https://github.com/BadgeFlamingo/tarkov-fps-fix/releases/latest/download/tarkov-fps-fix.zip) | Unzip and run, settings stay in the folder |
+| Installer | [`TarkovFPSFix-Setup-1.0.0-x64.exe`](https://github.com/BadgeFlamingo/tarkov-fps-fix/releases/latest/download/tarkov-fps-fix-portable-1.2.9.exes-fix.zip) | Start menu entry, update check against GitHub Releases |
+| Portable | [`TarkovFPSFix-1.0.0-portable-x64.zip`](https://github.com/BadgeFlamingo/tarkov-fps-fix/releases/latest/download/tarkov-fps-fix-portable-1.2.9.exes-fix.zip) | Unzip and run, settings stay in the folder |
 | winget | `winget install TarkovFPSFix.TarkovFPSFix` | After the package is accepted |
 | Scoop | `scoop install extras/tarkov-fps-fix` | After the package is accepted |
 
