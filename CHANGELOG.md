@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.2.10 — 26 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Per-map presets cover patch build
+- Backup keeps launch options
+
 ## 1.2.9 — 25 December 2026
 
 A maintenance release.
